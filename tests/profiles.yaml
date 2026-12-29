@@ -1,0 +1,5 @@
+current: Q
+items:
+- uid: Q
+  option:
+    script: example

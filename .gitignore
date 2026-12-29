@@ -1,0 +1,33 @@
+# Build products and IDE state
+**/bin/
+**/obj/
+**/publish/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.exe
+*.dll
+*.pdb
+*.zip
+
+# Per-user configuration, profiles and diagnostic output
+.env
+.env.*
+*.log
+*.tmp
+*.db
+*.original*
+*.csv
+*.jsonl
+settings.json
+profiles/
+backup/
+data/
+*.yaml
+*.yml
+!tests/clash-verge.yaml
+!tests/profiles.yaml
+!.github/workflows/*.yml
+!.github/workflows/*.yaml

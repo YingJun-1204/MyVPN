@@ -1,0 +1,25 @@
+mixed-port: 27671
+mode: rule
+hosts:
+  static.test: 127.0.0.1
+  sub.static.test: 127.0.0.1
+  proxy.test: 127.0.0.1
+  base.test: 127.0.0.1
+allow-lan: false
+log-level: info
+tun:
+  enable: false
+proxies:
+- name: TestNode
+  type: direct
+- name: B
+  type: reject
+proxy-groups:
+- name: 🔰 选择节点
+  type: select
+  proxies: [B, DIRECT]
+rules:
+- DOMAIN-SUFFIX,static.test,REJECT
+- DOMAIN,base.test,DIRECT
+- DOMAIN,proxy.test,🔰 选择节点
+- MATCH,DIRECT
